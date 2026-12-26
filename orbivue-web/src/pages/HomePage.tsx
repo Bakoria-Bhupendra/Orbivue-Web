@@ -1,27 +1,32 @@
-import Plasma from '../../@/components/Plasma';
+import Galaxy from '../../@/components/Galaxy';
+import { useColorModeValue } from '@/components/ui/color-mode';
 
 const HomePage = () => {
+  const isLightMode = useColorModeValue(true, false);
   return (
     <div style={{ width: '100%', height: '600px', position: 'relative' }}>
-  <Plasma
-    color="#053981"
-    speed={1}
-    direction="forward"
-    scale={1}
-    twist={1}
-    softness={0.5}
-    shine={1}
-    mouseInteractive
-    wave={1}
-    brightness={1}
-    grain={0.04}
-    quality={0.75}
-    fade={0}
-    opacity={1}
-    intro
-    lightMode={false}
-/>
-</div>
+      <Galaxy
+        density={1}
+        glowIntensity={0.3}
+        flareIntensity={1}
+        starSpeed={0.5}
+        mouseRepulsion
+        clickWarp
+        starColors={[]}
+        hueShift={140}
+        saturation={0}
+        starSize={1}
+        twinkleIntensity={0.3}
+        speed={1}
+        rotationSpeed={0.1}
+        layers={4}
+        direction="forward"
+        repulsionStrength={2}
+        mouseInteraction
+        intro
+        lightMode={isLightMode}
+      />
+    </div>
   )
 }
 

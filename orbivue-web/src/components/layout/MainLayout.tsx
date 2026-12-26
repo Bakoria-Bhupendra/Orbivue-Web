@@ -10,9 +10,9 @@ const MainLayout = () => {
       base: `"nav" "main" "footer"`, 
       lg: `"nav nav" "main main" "footer footer"`
     }} >
-      <GridItem area="nav" bg='blue' >NavBar</GridItem>
-      <GridItem area="main" bg='green' >Main Content</GridItem>
-      <GridItem area="footer" bg='black' ><Footer /></GridItem>
+      <GridItem area="nav" ><NavBar /></GridItem>
+      <GridItem area="main" ><Outlet /></GridItem>
+      <GridItem area="footer" bg='black' ></GridItem>
     </Grid>
   )
 }

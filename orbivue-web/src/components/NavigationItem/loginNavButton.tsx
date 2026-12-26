@@ -3,8 +3,8 @@ import { RiLoginCircleFill } from "react-icons/ri"
 
 const loginNavButton = () => {
   return (
-    <Button colorPalette="blue" variant="solid">
-        <RiLoginCircleFill /> Login
+    <Button bg="#1656bd" color="white" variant="solid" _hover={{ bg: "#E8F0FC", color: "#1656bd" }}>
+        <RiLoginCircleFill /> Sign In
       </Button>
   )
 }

@@ -5,8 +5,8 @@ import { LuDivide } from "react-icons/lu"
 
 const Logo = () => {
   return (
-    <div>
-      <Image src="../../public/Images/OrbivueLogo.png" alt="Orbivue Logo" boxSize="60px" />
+    <div className="flex flex-col items-start gap-3">
+      <Image src="../../public/Images/orbivue_logo.png" alt="Orbivue Logo" boxSize="60px" />
       <div>Your trusted partner for digital transformation and marketplace success across the globe.</div>
     </div>
   )
